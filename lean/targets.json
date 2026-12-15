@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-160344-F782-TwoColorAccessibilityOfPrimes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "efa4588e28e774ced987019cf8c266da682c7a1b675d08cda619128cde9f9814",
+      "source": {
+        "revision": "3c338a6dfa943486ae498fd7a82bce471477342f",
+        "path": "README.md",
+        "sha256": "15ba3529f170f393b2397bd52e838c12102d067268e4c1ded52e4e5af073d676",
+        "authors": [
+          "Bruce M. Landman",
+          "Aaron Robertson"
+        ],
+        "locator": "Open Problem Garden, node 1797, Question and first paragraph of Discussion",
+        "prior_credit": "Open Problem Garden credits Bruce M. Landman and Aaron Robertson. Oscar Quester answered the question affirmatively in a preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every coloring of the positive integers with two available colors and every integer $k\\ge 2$, is there a strictly increasing sequence of $k$ positive integers of one color such that each successive difference is prime?",
+          "title": "Do two colors force arbitrarily long monochromatic sequences with prime gaps?",
+          "value": "The target asks for a formal proof of the known two-color answer. It keeps the length arbitrary and requires every step to be prime."
+        },
+        "zh": {
+          "statement": "任意二染色正整数后，对每个整数 $k\\ge 2$，是否都存在同色的严格递增的 $k$ 个正整数，使每个相邻差都是素数？",
+          "title": "二染色能否保证任意长的同色素数差序列",
+          "value": "目标是形式化已有的二染色结论。序列长度可以任意指定，每一步的差都必须是素数。"
+        }
+      }
+    }
+  }
 }
